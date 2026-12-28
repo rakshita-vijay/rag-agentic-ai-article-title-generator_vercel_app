@@ -1,6 +1,6 @@
 # Article Topic Generator (Vercel + Supabase)
 
-Same 5-stage Gemini pipeline as the original Streamlit app, now:
+Same 5-stage Gemini pipeline as the [original Streamlit app](https://github.com/rakshita-vijay/rag-agentic-ai-article-title-generator), now:
 - deployed as a Next.js app on Vercel (instead of Streamlit)
 - protected by Supabase email/password login
 - history saved to a Supabase Postgres table instead of `st.session_state`
