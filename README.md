@@ -6,7 +6,7 @@ A web app that turns any theme into 5–10 researched, ready-to-use article topi
 
 🧪 **Original Streamlit version:** [Click here](https://github.com/rakshita-vijay/rag-agentic-ai-article-title-generator)
 
-*** 
+***
 
 ## 🎉 What Is This?
 
@@ -190,7 +190,7 @@ This project is licensed under the MIT License.
 
 ***
 
-**Built with ❤️ by Rakshita and lots of ☕ + 🤖**
+**Built with ❤️ by Rakshita and lots of ☕**
 
 ***
 

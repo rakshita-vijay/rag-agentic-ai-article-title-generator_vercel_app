@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#11101d"/>
+  <circle cx="1030" cy="250" r="250" fill="#1b1730"/>
+  <circle cx="1060" cy="180" r="4" fill="#d9c8ff"/>
+  <circle cx="1120" cy="360" r="3" fill="#a987f7"/>
+  <circle cx="870" cy="115" r="3" fill="#d9c8ff"/>
+  <circle cx="930" cy="510" r="4" fill="#a987f7"/>
+
+  <rect x="92" y="87" width="340" height="48" rx="24" fill="#251d43" stroke="#514076"/>
+  <text x="117" y="118" fill="#d5c4ff" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="1">AI-POWERED IDEAS</text>
+
+  <text x="92" y="235" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700">Article Topic</text>
+  <text x="92" y="312" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700">Generator</text>
+  <rect x="92" y="350" width="94" height="6" rx="3" fill="#9a7bff"/>
+  <text x="92" y="408" fill="#c9c5d7" font-family="Arial, Helvetica, sans-serif" font-size="27">Create engaging article topics with AI</text>
+  <text x="92" y="463" fill="#9b96ad" font-family="Arial, Helvetica, sans-serif" font-size="20">Research-backed ideas, ready to write.</text>
+
+  <rect x="786" y="150" width="310" height="340" rx="22" fill="#080711" opacity=".35"/>
+  <rect x="770" y="134" width="310" height="340" rx="22" fill="#211b37" stroke="#514076" stroke-width="2"/>
+  <circle cx="812" cy="178" r="7" fill="#b99cff"/>
+  <text x="832" y="185" fill="#d8cdf2" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">YOUR NEXT BIG IDEA</text>
+  <rect x="800" y="217" width="250" height="2" fill="#403858"/>
+  <text x="800" y="264" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">01</text>
+  <rect x="848" y="245" width="186" height="11" rx="5" fill="#a891d9"/>
+  <rect x="848" y="268" width="142" height="8" rx="4" fill="#625a75"/>
+  <text x="800" y="327" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">02</text>
+  <rect x="848" y="308" width="205" height="11" rx="5" fill="#a891d9"/>
+  <rect x="848" y="331" width="160" height="8" rx="4" fill="#625a75"/>
+  <text x="800" y="390" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">03</text>
+  <rect x="848" y="371" width="168" height="11" rx="5" fill="#a891d9"/>
+  <rect x="848" y="394" width="190" height="8" rx="4" fill="#625a75"/>
+  <rect x="800" y="430" width="190" height="27" rx="13" fill="#352658"/>
+  <text x="817" y="449" fill="#cfbaff" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">RESEARCHED WITH AI</text>
+
+  <text x="92" y="570" fill="#817a97" font-family="Arial, Helvetica, sans-serif" font-size="17">rag-agentic-ai-article-title-generator.vercel.app</text>
+</svg>
